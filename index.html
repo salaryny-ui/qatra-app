@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>قطرة | تطبيق تذكير شرب الماء</title>
+  <meta name="description" content="قطرة: تطبيق بسيط يذكّرك بشرب الماء ويتابع كمية مياهك اليومية.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">💧 قطرة</a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة">☰</button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">الرئيسية</a>
+        <a href="#features">المميزات</a>
+        <a href="#about">عن التطبيق</a>
+        <a href="#testimonials">آراء العملاء</a>
+        <a href="#contact">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>اشرب ماء كفاية،<br>وخلّي قطرة تذكّرك</h1>
+          <p>
+            تطبيق بسيط يذكّرك بشرب الماء خلال يومك،
+            ويعرض لك كم كوب شربت وكم بقي لتصل إلى هدفك.
+          </p>
+          <a href="#contact" class="btn">حمّل التطبيق الآن</a>
+        </div>
+        <div class="hero-image">
+          <svg viewBox="0 0 200 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="قطرة ماء">
+            <path d="M100 10 C100 10 20 100 20 150 A80 80 0 0 0 180 150 C180 100 100 10 100 10 Z"
+                  fill="#2EC4B6"/>
+            <path d="M60 150 A40 40 0 0 0 100 190" stroke="#ffffff" stroke-width="10"
+                  stroke-linecap="round" fill="none" opacity="0.7"/>
+            <circle cx="150" cy="60" r="10" fill="#FFC857"/>
+            <circle cx="40" cy="40" r="6" fill="#FFC857"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="features">
+      <div class="container">
+        <h2 class="section-title">ليش قطرة؟</h2>
+
+        <div class="features-grid">
+          <div class="card">
+            <div class="icon">⏰</div>
+            <h3>تذكير ذكي</h3>
+            <p>اختر الأوقات المناسبة لك وسنرسل لك تنبيهًا لطيفًا لشرب الماء.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">📊</div>
+            <h3>متابعة يومية</h3>
+            <p>شاهد عدد الأكواب التي شربتها اليوم وتقدّمك خلال الأسبوع.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">🎯</div>
+            <h3>هدف يناسبك</h3>
+            <p>حدّد هدفك اليومي حسب وزنك ونشاطك، وعدّله متى شئت.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section about" id="about">
+      <div class="container about-inner">
+        <div class="about-box">💦</div>
+        <div class="about-text">
+          <h2 class="section-title right">عن التطبيق</h2>
+          <p>
+            قطرة تطبيق صُمّم ليساعدك على بناء عادة شرب الماء بسهولة.
+            فكرتنا بسيطة: كوب ماء في وقته يحسّن تركيزك ونشاطك ومزاجك.
+          </p>
+          <p>
+            التطبيق مجاني، خفيف على الهاتف، وسهل الاستخدام لجميع الأعمار.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="testimonials">
+      <div class="container">
+        <h2 class="section-title">ماذا يقول مستخدمونا</h2>
+
+        <div class="testimonials-grid">
+          <div class="card">
+            <p class="quote">"صرت أشرب ماء أكثر بكثير، التنبيهات لطيفة وغير مزعجة."</p>
+            <p class="person">سارة أحمد</p>
+          </div>
+
+          <div class="card">
+            <p class="quote">"التطبيق بسيط وسريع، وأحب شكل الألوان فيه."</p>
+            <p class="person">محمد خالد</p>
+          </div>
+
+          <div class="card">
+            <p class="quote">"ساعدني أصل لهدفي اليومي، أنصح فيه كل طلاب الجامعة."</p>
+            <p class="person">ليلى يوسف</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">تواصل معنا</h2>
+
+        <form id="contactForm" class="form" novalidate>
+          <div class="form-group">
+            <label for="name">الاسم</label>
+            <input type="text" id="name" placeholder="اكتب اسمك">
+            <small class="error" id="nameError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">البريد الإلكتروني</label>
+            <input type="email" id="email" placeholder="example@email.com">
+            <small class="error" id="emailError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="message">رسالتك</label>
+            <textarea id="message" rows="4" placeholder="اكتب رسالتك هنا"></textarea>
+            <small class="error" id="messageError"></small>
+          </div>
+
+          <button type="submit" class="btn">إرسال</button>
+          <p class="success" id="successMsg"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <h3>💧 قطرة</h3>
+        <p>تطبيق تذكير شرب الماء.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">الرئيسية</a>
+        <a href="#features">المميزات</a>
+        <a href="#about">عن التطبيق</a>
+        <a href="#contact">تواصل معنا</a>
+      </div>
+
+      <div>
+        <p>hello@qatra.example</p>
+        <p>غزة، فلسطين</p>
+      </div>
+    </div>
+    <p class="copy">© 2026 قطرة. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <button id="topBtn" class="top-btn" aria-label="العودة للأعلى">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
